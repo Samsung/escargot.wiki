@@ -1,18 +1,10 @@
 #### Maintainers                                                                                                                                                                       
-* akosthekiss (Steering Committee)
-* ksh8281 (Steering Committee)
-* clover2123 (Steering Committee)
+* ksh8281
+* clover2123
 * yichoi (Steering Committee, Project main contact)
 
 #### Committers
-* zherczeg
-* bwikbs
-* ryanhc
-* rerobika
-* robertsipka
-* seungsoo47
-* rtakacs
-* bbrto21
+
 
 
 
