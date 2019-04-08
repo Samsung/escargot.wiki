@@ -15,6 +15,7 @@ If you have a question about Escargot code, have trouble any documentation, woul
 **There are several labels on the Issue. Please choose proper labels on the purpose.**
 * **bug**
 * **enhancement** : feature enhancement proposal
+* **ES2015** : new proposal of specific ES2015 feature
 * **feature request** : new feature proposal
 * **project announcement** : general announcement on the project such as new release, new Maintainer/Reviewer and so on
 * **question** : any questions on the project
