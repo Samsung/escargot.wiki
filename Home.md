@@ -13,6 +13,7 @@ Welcome to the Escargot wiki!
 - [Development Process](Development-Process)
 - [Community Guidelines](Community-Guidelines)
 - [Patch Submission Process](Patch-Submission-Process)
+- [Coding Style Guide](Coding-Style-Guide)
 
 **Document**
 - [Getting Started](Getting-Started)
