@@ -30,7 +30,7 @@ export PKG_CONFIG_PATH="/usr/local/opt/icu4c/lib/pkgconfig"
 ### Build Escargot
 
 ```sh
-git clone https://github.com/pando-project/escargot.git
+git clone https://github.com/Samsung/escargot.git
 cd escargot
 git submodule update --init third_party
 cmake -DESCARGOT_HOST=linux -DESCARGOT_ARCH=x64 -DESCARGOT_MODE=release -DESCARGOT_OUTPUT=bin -GNinja
